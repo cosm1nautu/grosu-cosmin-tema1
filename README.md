@@ -91,5 +91,4 @@ Comenzi de rulare (din folderul respectiv):
 - https://www.w3schools.com/python/python_inheritance.asp – moștenire de clase și `super()` în Python
 - https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html – testarea ieșirii standard cu `capsys` în `pytest`
 - https://matplotlib.org/stable/gallery/user_interfaces/embedding_in_tk_sgskip.html – integrarea graficelor `matplotlib` în `tkinter`
-- Link conversație asistent AI: <!-- adaugă aici link-ul share-uibil al conversației -->
-- Repository GitHub (dacă este încărcat): <!-- adaugă aici URL-ul repository-ului GitHub -->
+- Repository GitHub (dacă este încărcat): <!-- [https://github.com/cosm1nautu/grosu-cosmin-tema1](https://github.com/cosm1nautu/grosu-cosmin-tema1) -->
